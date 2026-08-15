@@ -7,7 +7,6 @@ function App() {
   const [task, setTask] = useState([])
   const [editId, setEditId] = useState(null);
 
-
   // =========================
   // ADD / UPDATE NOTE
   // =========================
